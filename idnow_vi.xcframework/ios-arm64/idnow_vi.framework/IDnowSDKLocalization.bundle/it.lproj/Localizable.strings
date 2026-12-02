@@ -212,10 +212,10 @@
 "IDNOW_ERROR_DESCRIPTION_1009_404" = "L'Ident-ID non è corretto. Verifichi l'ID e riprovi.";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_410" = "L'ID ident non è più valido. Si prega di contattare il nostro supporto support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_410" = "L'ID ident non è più valido. Si prega di contattare il nostro supporto support@idnow.io";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_412" = "L'ID ident non è più valido. Si prega di contattare il nostro supporto support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_412" = "L'ID ident non è più valido. Si prega di contattare il nostro supporto support@idnow.io";
 
 /* No comment provided by engineer. */
 "IDNOW_ERROR_DESCRIPTION_1009_500" = "Purtroppo si è verificato un errore interno. Contatti il nostro supporto %@ e indichi il seguente codice di errore: %@";
@@ -393,12 +393,6 @@
 
 /* No comment provided by engineer. */
 "INFO_LICENSE_WIGGLE_DESCRIPTION" = "Adesso ruoti il documento d'identità dall'alto verso il basso in modo che siano visibili le caratteristiche di sicurezza.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_MESSAGE" = "Impossibile eseguire l'identificazione su un dispositivo sul quale è stato eseguito il jailbreak.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_TITLE" = "Dispositivo su cui è stato effettuato il jailbreak";
 
 /* No comment provided by engineer. */
 "NAVIGATION_ITEM_BACK_BUTTON_TITLE_DEFAULT" = "Indietro";

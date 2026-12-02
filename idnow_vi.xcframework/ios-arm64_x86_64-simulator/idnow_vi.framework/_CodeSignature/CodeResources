@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/IDnowAppearance.h</key>
 		<data>
-		GNle30fR/Ikjxe9RB08Oez5rb3E=
+		bTQBV4Ydakh1y+zzr/wn8sIAslg=
 		</data>
 		<key>Headers/IDnowCertificateProvider.h</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Headers/IDnowController.h</key>
 		<data>
-		UI4fWRNyzQW+nekFgnVKQNM3Q0c=
+		lwD1j8QRtC3wN6o5m3rSvQTcuB0=
 		</data>
 		<key>Headers/IDnowDtlsCertificateProvider.h</key>
 		<data>
@@ -38,11 +38,19 @@
 		</data>
 		<key>Headers/NSError+IDnowError.h</key>
 		<data>
-		m6jqWUnikA6/Zp6CXJcODmH5NP0=
+		btaqzfr2l21UI+uZdkUEDXDzhVo=
 		</data>
 		<key>Headers/idnow_vi.h</key>
 		<data>
 		yBYIrUOeujpSPGr/CbXVOTeS4yE=
+		</data>
+		<key>IDnowFonts.bundle/RedHatDisplay-Bold.otf</key>
+		<data>
+		eSbQzRXmTBRyYxCs1DS5yvZMY/c=
+		</data>
+		<key>IDnowFonts.bundle/RedHatDisplay-Medium.otf</key>
+		<data>
+		fgw6LzI2q0LWexUPolwWTD8FgV4=
 		</data>
 		<key>IDnowImages.bundle/animate-agentsBusy.json</key>
 		<data>
@@ -3492,7 +3500,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			xFbxTKXGjDEFxh74vyVq8lB0PEY=
+			aXK4jJCtM1IElGfHPbcGTV4wI6o=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3501,7 +3509,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			gvBYPbwDFFThPEBpTZjHbRrfjSI=
+			nvxCs+hzyqpzS6jPyZL3jqC4d6g=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3510,7 +3518,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			vKKXNckEZwaiEesVwCBjWQFwciI=
+			IWIaUkOu60dQmoeaZR/4eizVNYQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3519,7 +3527,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			LfJBHdIm/+haTLswYr68ji2U0/k=
+			Eh8TAGFpvkQOd+g6BfNMGOsKUEw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3528,7 +3536,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			U5ywWpX+IsAXiYPaugvIEQN2DF4=
+			iB92p93jATkL2WeK+7BA50DEth4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3537,7 +3545,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			cvRqDKn1ZYfZnpnfa6DGbUE2x1s=
+			Gv7SBywmGYfb6g8PSO1xucnt+hg=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3546,7 +3554,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			5VWuumGaBUZ0Die9AJ/9SEenXA4=
+			WmlIecx/UiZDfg2/oZ559hBItdQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3555,7 +3563,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			or9usKCn/EkTbS6ljHWSwZbUMPM=
+			ncdK9sdkwAoFyJWQBK7K3LwkVYI=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3564,7 +3572,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			5y+OqRQLmFgh2mgvFUhH6EpOBU4=
+			9mRz9Fm3Fe4yC1/sHXcbbdufCbY=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3573,7 +3581,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			C7R2fRWo8LRiTLPMpUUqbX5zis4=
+			E09skloN71N8R8mHMDu/2+fWOKs=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3582,7 +3590,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			zHR3yGYDoKiUKEP5pD3TMovyV3g=
+			wwwt1ckIu3qbmNr/3MrvIOXTQrg=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3591,7 +3599,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			IM7s+/sad4nfOzFFyxiu6nvgJq8=
+			olKb4sVHGxcUfiCKlo8tdCviuPA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3600,7 +3608,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			1ApuU76pIRLKJYA2Q0Px1q8Vpe8=
+			gdS+gB0Xid9z1J5lAEMw45eMRZk=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3609,7 +3617,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			IkTA/p70n1ESQFV1W2Bo5HMnUTc=
+			9zvylu93Tkq+8JAGctfUTcf6e04=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3618,7 +3626,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			QYxsWCixkHkHMilwW91PyiuV/88=
+			JlkC4k/KNI95QyvQvyxI1SDvA2A=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3627,7 +3635,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			6438WVhVTBItXVIW/DVQYcKtGIc=
+			W6TMJLrlgItv+nU6hlo9KPdijY0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3636,7 +3644,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			u4AUHzn8cOM+wP23+ZPwHwH1oCA=
+			97YeMS+tqhTCSrsM8TSjWDLFrhc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3645,7 +3653,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			1b+bRWMt5pk6zE6AfbInJqLVhV0=
+			2obTI9Fh8hhHtVUcq+BL9D7kUlU=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -3952,15 +3960,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		vl9L7xZu6htElLdqxUsKoIJHmx8=
+		bStaDDZIUsBRrJRDsMd6egOpqAo=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		ENYBNl0EBZRl92oG8ACUkOk1V2o=
+		j9pigSK+kWqdZApbBoXbntcg8jM=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		h8zq1B+W6S+t+0/dfXRNquzudQY=
+		ViW19RDQv0ASu7WeBq7HaV9aSXc=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -3968,19 +3976,19 @@
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		1QzCu9xR3KdWE9z6fBCObGnFoQs=
+		OsBssxZ9vDTDRCSNsQgiw7Tfbhg=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		R3NivEuv7224G2C7k+T76Dj4CC8=
+		Li4UtqbLn0c1xVIsYpzz6Vf5OfM=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		1QzCu9xR3KdWE9z6fBCObGnFoQs=
+		OsBssxZ9vDTDRCSNsQgiw7Tfbhg=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		06sA83AVEdQqu1JcX2FTNBlUtHY=
+		wDQIbK04WxJIOYXeN15iAcZmu/8=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -3988,19 +3996,19 @@
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		sbTe+wOzO6qFCIUay6zItku8bYE=
+		Jw3/BYJjns3egupwhGafJMthrZY=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Q2/jLKEIwYIX4abdjkkmfSQS0i4=
+		sS8HYARuf9z/WoKoNkzLZ9P2egE=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		sbTe+wOzO6qFCIUay6zItku8bYE=
+		Jw3/BYJjns3egupwhGafJMthrZY=
 		</data>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		CWsgQERA+XIKPam7heKxDW83erA=
+		URxU+iQN7rk80QyJeWal8AQfH6U=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -4012,11 +4020,11 @@
 		</data>
 		<key>idnow_vi_dynamic_config-Debug.xcconfig</key>
 		<data>
-		6guDinidU5fcPKMDc7o4i/uxk1g=
+		/4dibfwgzcjCXbA6VOTKJE08gUU=
 		</data>
 		<key>idnow_vi_dynamic_config-Release.xcconfig</key>
 		<data>
-		iDfsZcUaDMghhBxMK58KO6B7Q2s=
+		4WA36DreG+3Ln7p6xfgTka6/FZ0=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -4039,7 +4047,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			o5+b8XWAYWyFsK7TZgpgdUJNMLVjRng2Wwqa2vsEmdw=
+			FT17PsvSsthd4jjUCs2z8AOir3Sr4EyXuLTwnRK1Y2Q=
 			</data>
 		</dict>
 		<key>Headers/IDnowCertificateProvider.h</key>
@@ -4053,7 +4061,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			utyPDIPk4MUSgYZU/z/KLlHLzbx1+cZrYwa2fp4gkXU=
+			7VWTO4sZPUQXHi9ikg6zwoMkFFGpUIhg5Vh29ztC+So=
 			</data>
 		</dict>
 		<key>Headers/IDnowDtlsCertificateProvider.h</key>
@@ -4081,7 +4089,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9oe9qivf4QccA9+ijDwlj3Yi1x6f8L05KrmjFw8rfmo=
+			b1FQwVnmc01d/thEMUqHT9Aaruz+R9G1N3m+/wZNqQU=
 			</data>
 		</dict>
 		<key>Headers/idnow_vi.h</key>
@@ -4089,6 +4097,20 @@
 			<key>hash2</key>
 			<data>
 			J7kKSO1QMW1VHLKNHxbibAJWRT2BdJXP7ygGk/QCjvM=
+			</data>
+		</dict>
+		<key>IDnowFonts.bundle/RedHatDisplay-Bold.otf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n2ngnAxRsiQynpO/E+/AuGkugAfN6HDacFTczTsQv+I=
+			</data>
+		</dict>
+		<key>IDnowFonts.bundle/RedHatDisplay-Medium.otf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Cxwb/kc6hXDzsa9SYIWY50OUBF8LW5tKwY2sWpX0w8A=
 			</data>
 		</dict>
 		<key>IDnowImages.bundle/animate-agentsBusy.json</key>
@@ -10122,7 +10144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iA7jsRd7IAw2jge9lktCo4rLZByC85uF1B9pxqolz2A=
+			KBJ81xLnIwL25gntR6kgB+kdDtAjx3PvfjwYkR21dNo=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10131,7 +10153,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tXiCaI0F844FbUgST0ecGguCd1gLWeLCFmBNQsBB3c0=
+			NIizQph1A88lrAVAmzA7sL+D8xCP6ObCF5g+I5wjwn8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10140,7 +10162,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wn1l18g3o/2zbtljyc51X2hujhrVX4g3n+flND/4TRw=
+			o2RpG2q2DJLZ/wIYbnYJfQH6kLnWHTwqfRQ+hxvBQyw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10149,7 +10171,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pRi/02yH30R+e80AqNBFOnaJbm2FzTCQFucuVFSwzbY=
+			8O1/2LMxGpfJBAw8v433wmeL4PwnkymLkSyk3AkCAR8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10158,7 +10180,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+b6Xald8JvZn4606fIcPPcRW2zt9D0rKSlO56x4zdnA=
+			0iSJOIGcE/lHRt7WLQHIyYRHyBr9BsOoxwnv18plS2o=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10167,7 +10189,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OIEtUc45RyE5wG9bP/+/7vucs/5UhKOtHyyoD28DFIs=
+			M2zGPpZ9Ci/whHLyv5qXMMa9MAQ1eIfkzVbBirkIdqQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10176,7 +10198,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YubrtNATmba7Ks1dedpDWROmzP84KGtqHVeCVd9vDmM=
+			tW4L0TFXuaUI9JEtCYR5/bTJyJt1MBamrVKAJfaau5U=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10185,7 +10207,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GSKqlmBRYbd7P5mAvzcANxiCj6p8ml1fkNpEPKYRGJ0=
+			kt6M46ypatAL8G9CpGBLu0S4Lsrq+pVfWVutnfsjNEA=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10194,7 +10216,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			FHcawIl4FnezKppXZQiB7n5K9D8Mw2hbh2Y1Pi2k/Fg=
+			zw/Vwm5pkPBR31Y9I+P+7aaZymbx9TBfaUWUmO9Evrw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10203,7 +10225,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mQrXf/ybM9zBWgjh/HIi9mNlRPTnhlpYw7yO/D2xBaM=
+			HoHhnNyybzHJZYk8osPc57QQ94b0pvSr0BJJm9oiobQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10212,7 +10234,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nLubEloRIZwtGuIKwe4km5dgRtkGsxa7yC9RnBDN4g0=
+			wfmUx3o2zlPAkJhwzLL8SxV0dlfv/EQPSRyKgc+i4yI=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10221,7 +10243,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MaUClXhecZEP1ndkIyYh1xH2otJfre/J4WpQAjlacTk=
+			KP5lIcnJJd5xvdvSEjgn8irqtkcofT4xwbBZr6ELqWc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10230,7 +10252,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			l0nAvWQdbTKRN2xb8wRkx2fwTaMaCrD4s/bpWSq6YSg=
+			hNlYIaD7r5shWGbgvU8FAxh7VBFNoExr5P4eT+FFh4M=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10239,7 +10261,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			e/CMLEAtq9jPM++hb6lpbPXNn5bsRtCwAg+aNVZW6OE=
+			yLkAZKGnH5Ld6122VvyGYIJuxNqIsOHZL94gFM2Bjr4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10248,7 +10270,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			61bL5owxq42ZtDxdjNAtzYGxzNFHOaeKMLNXmOLrKaY=
+			87+ZqfTTdsuTzyUH4n6/U8I0kB678LqBlgYqjCnAJAI=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10257,7 +10279,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			00XEbR91TuaTRmEF8m8PL8PwdRhtYaE6uj6leWTd0HE=
+			0e71WKpZiACMC/6MEH+CY49bauoPJ17S18F02YOnC3Q=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10266,7 +10288,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xHU8aZPH6fbzRR3wtCopVjPIjOsbWNiYsut6rJtI4Fo=
+			jMYplQGHDpymIM7a+OzBZ6dmtdcymeW2Y/A73fIpnpQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10275,7 +10297,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8DyJcJFsnySAFRXFAcv96dw+Jju3qy4kHwYJTHmvnP4=
+			HwkqRCDaP1fUw4Y4LgXJaWUoE4vfwRJI9xLVww3KAAQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -10809,14 +10831,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			T4gd8hlbHYEuWIoSuWYZOSDgpuMgVOQwjc+g3xwOrYU=
+			L6r7VADtKoX8ykPezGX3KY9kg9g19ZNF/WtW2q2BC9o=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0ueBhCezyo+h2FC51d5d7smPKPuKtcrCY4lLap/ejcA=
+			t2nY+VXCJx3NbkgwKc4lQth66Arp9XGRTe0pz1Apt6c=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -10830,28 +10852,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zGMBZNtKldM0KLa+NX+7Ck/3KeRB1XjSpNoonG+iK7I=
+			WtG0TRqnT/mC/4cfrQUBDayCcy1dBqbrjlwQvUQG6Ck=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Kjpr6HnXTSLPfy0NcHCltOT8DiVTY2YUjsbcgnO/0tk=
+			vezWFMOXrC7aGxTM8wPnOKA/p982DmVCtrz7LAeQ7/Q=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zGMBZNtKldM0KLa+NX+7Ck/3KeRB1XjSpNoonG+iK7I=
+			WtG0TRqnT/mC/4cfrQUBDayCcy1dBqbrjlwQvUQG6Ck=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NNA7Uhs+t/8k/tQGYzIM0cXONwXETmeMZ4HSxa+LW0U=
+			F83eyqt6sEm2U8nSKXwhp62Kayfr26WQNsJVi5VbWPA=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -10865,28 +10887,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yRY4gy62beg2J9RMQuJQiXeyWvFPWqMQPEVs+7z+ZDU=
+			2pZWKdy3kmfzlB9zZdgAbfDhp26k1Eg1cM3tLoJig90=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			x2U9I40ET5eXdZEuBjTB9E9QHS+X6dvxF2aQD9xkzRM=
+			zMfcS+/7Ih85DCiOt6uTdSoOQ0NPVNyFKgjVthE850Y=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			yRY4gy62beg2J9RMQuJQiXeyWvFPWqMQPEVs+7z+ZDU=
+			2pZWKdy3kmfzlB9zZdgAbfDhp26k1Eg1cM3tLoJig90=
 			</data>
 		</dict>
 		<key>Modules/idnow_vi.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wZjHUH30rPsIFbk9lJm4RiDaIuIsNg3+MDTv9Q11uPE=
+			/QG6HLLkvGEA43cv0WptHEN1J/R7jf4LT9zkjF8k/ck=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -10907,14 +10929,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wExFUZGxpV0E3ebSDjx/hKexUeW/cDb93SCFZN05fWc=
+			/oCeQlMna3ymI2CZ8VE6uEABsNw/e54EjiSl2uYo+3Q=
 			</data>
 		</dict>
 		<key>idnow_vi_dynamic_config-Release.xcconfig</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a3869b8FcIz0NpetKNtLcz2zQ1VXmYsAntH9YFP4mnM=
+			IW/p5PcLYt7rYGoQ6N3CoLcfY8GGz+esaQDhYASeuI0=
 			</data>
 		</dict>
 	</dict>

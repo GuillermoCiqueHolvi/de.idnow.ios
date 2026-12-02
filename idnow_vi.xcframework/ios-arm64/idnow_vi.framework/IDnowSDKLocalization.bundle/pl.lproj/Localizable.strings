@@ -212,10 +212,10 @@
 "IDNOW_ERROR_DESCRIPTION_1009_404" = "Twój identyfikator jest niepoprawny. Sprawdź i spróbuj ponownie.";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_410" = "Twój identyfikator jest już nieważny. Skontaktuj się z naszym działem wsparcia support@mail.idnow.de.";
+"IDNOW_ERROR_DESCRIPTION_1009_410" = "Twój identyfikator jest już nieważny. Skontaktuj się z naszym działem wsparcia support@idnow.io.";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_412" = "Twój identyfikator jest już nieważny. Skontaktuj się z naszym działem wsparcia support@mail.idnow.de.";
+"IDNOW_ERROR_DESCRIPTION_1009_412" = "Twój identyfikator jest już nieważny. Skontaktuj się z naszym działem wsparcia support@idnow.io.";
 
 /* No comment provided by engineer. */
 "IDNOW_ERROR_DESCRIPTION_1009_500" = "Niestety wystąpił błąd wewnętrzny. Skontaktuj się z naszym działem pomocy %@ i podaj następujący numer błędu: %@.";
@@ -393,12 +393,6 @@
 
 /* No comment provided by engineer. */
 "INFO_LICENSE_WIGGLE_DESCRIPTION" = "Przechyl dokument w górę i w dół, abyśmy mogli zobaczyć jego zabezpieczenia.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_MESSAGE" = "Nie można wykonać weryfikacji na urządzeniu ze złamanym zabezpieczeniem (jailbrake).";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_TITLE" = "Urządzenie ze złamanym zabezpieczeniem (jailbreak)";
 
 /* No comment provided by engineer. */
 "NAVIGATION_ITEM_BACK_BUTTON_TITLE_DEFAULT" = "Cofnij";

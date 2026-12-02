@@ -212,10 +212,10 @@
 "IDNOW_ERROR_DESCRIPTION_1009_404" = "O ID de identificação inserido está incorreto. Por favor tente novamente. ";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_410" = "Sua identidade não é mais válida. Contate por favor nosso apoio support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_410" = "Sua identidade não é mais válida. Contate por favor nosso apoio support@idnow.io";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_412" = "Sua identidade não é mais válida. Contate por favor nosso apoio support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_412" = "Sua identidade não é mais válida. Contate por favor nosso apoio support@idnow.io";
 
 /* No comment provided by engineer. */
 "IDNOW_ERROR_DESCRIPTION_1009_500" = "Oops. Ocorreu um erro inesperado. Por favor contacte o serviço de apoio %@ e reporte o seguinte código de erro: %@";
@@ -393,12 +393,6 @@
 
 /* No comment provided by engineer. */
 "INFO_LICENSE_WIGGLE_DESCRIPTION" = "Por favor incline o seu documento para a frente e para trás, para podermos verificar as características de segurança.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_MESSAGE" = "Não é possível iniciar a Identificação num dispositivo modificado (jailbreak).";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_TITLE" = "Dispositivo alterado (jailbrake)";
 
 /* No comment provided by engineer. */
 "NAVIGATION_ITEM_BACK_BUTTON_TITLE_DEFAULT" = "Voltar";

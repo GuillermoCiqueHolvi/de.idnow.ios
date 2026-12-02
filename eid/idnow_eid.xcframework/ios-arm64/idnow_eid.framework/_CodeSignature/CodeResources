@@ -6,11 +6,11 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		zf/h5P/Xufr1L8SWN9cb4CITZ+E=
+		28hKYEdNL7w7CHVUCdfiTNHdFDs=
 		</data>
 		<key>Headers/idnow_eid-Swift.h</key>
 		<data>
-		SFhQdumz8ZPaPPb3xj8zH9+wQKc=
+		wKFMnsUNUDRMWZOR7p2FQB5H6NI=
 		</data>
 		<key>Headers/idnow_eid.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>IDN_eIDTutorialCell.nib</key>
 		<data>
-		+eXcxpqF+Di4te2WeLCqD5fWJC8=
+		cMpF09deAiYis+agbA3I93qb4gk=
 		</data>
 		<key>IDNowCountries.json</key>
 		<data>
@@ -26,19 +26,19 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		82+vRrSys5aA+8kgcnHOW8karO4=
+		E5aDLzjFosK5tKfDjT/8NzdKBIQ=
 		</data>
 		<key>Main.storyboardc/4A7-6o-ySM-view-S9Q-Fw-hIu.nib</key>
 		<data>
-		2tnK9SWCK/2EwXhpYftNZ8sgI4o=
+		c4LbWT5ucj4oVRZY3BiOxyUXfNU=
 		</data>
 		<key>Main.storyboardc/4T0-9q-ulx-view-aEG-AN-Z5X.nib</key>
 		<data>
-		43oZrUGVvgU5fYJfnu5c/2su/6g=
+		QD+jsR9oPIgba6/GL6rfmNfoh88=
 		</data>
 		<key>Main.storyboardc/DSD-yn-LvZ-view-ZIi-nX-EFq.nib</key>
 		<data>
-		v/K7qasEMpszWr+GWwJLcG3cEdI=
+		AS28tIHbDz+DR1bbYWhwfGJskXI=
 		</data>
 		<key>Main.storyboardc/IDN_eIDCardCommunicationViewController.nib</key>
 		<data>
@@ -86,63 +86,71 @@
 		</data>
 		<key>Main.storyboardc/Q0r-e8-XU3-view-3a2-mP-f9M.nib</key>
 		<data>
-		9FqC8cnblGYjuSwd8LwH3R/6f6M=
+		YlNPAlOhQTWMZNw1kUokvFQFIBg=
 		</data>
 		<key>Main.storyboardc/USB-HO-aHV-view-eqG-i7-24r.nib</key>
 		<data>
-		/GqQze4W3SNqUfFfNBmtsheroz4=
+		WRxLH0iINtCBEx1zdBbeHHOXeGA=
 		</data>
 		<key>Main.storyboardc/Xec-zN-vDX-view-ArN-Yg-uDW.nib</key>
 		<data>
-		IgAolHx82M9uPTWT2W1vKbShcUI=
+		PdMsx0ONxtUn1VtOJ0NbB6+fnSk=
 		</data>
 		<key>Main.storyboardc/YqU-pO-g8U-view-bAV-iu-57O.nib</key>
 		<data>
-		jqSgToKOHEsc1wG1pPowQRGcoB8=
+		jZnfIkGchMHCLOf7L4kXW2cwmbI=
 		</data>
 		<key>Main.storyboardc/Yr8-uD-Yb2-view-bIo-uh-sFa.nib</key>
 		<data>
-		76Ab+FrIB8KEWFbJnVHbhPM72PU=
+		XB8oPNxhaAjym+Ylgn4V1ZBihH4=
 		</data>
 		<key>Main.storyboardc/kGX-zu-Wm7-view-MAL-0D-p39.nib</key>
 		<data>
-		XG/voMn6h5R8J41Os1L/nVKpQ3o=
+		7KSLnGLt1yOMOICsDuVgA0EZkJg=
 		</data>
 		<key>Main.storyboardc/lcy-Cu-uBz-view-oFb-Ub-X53.nib</key>
 		<data>
-		SFufhQvQqHjyzbN0hGD3kfx4dhI=
+		0rqDPGJqtR06wATd5KqCvki0wJs=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		sNpgiVbOvYE/Wn6xdZzJ90Izgk0=
+		79F/e9hX4AceIGO1uJ+y+1dveLo=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		t+uvl3IaB29eXr6q2ds5NQXYaNo=
+		W2BwYaW7KCxQykrnDJcyvR6m3t0=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		bMGAlJqzrltTHFXFiOw98wwSJuA=
+		FE0+WFhn7LcOM9p8w2W+V+dzG1I=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		bM99kxOK5iRi55zmYO7q6rA5NfA=
+		jU4ZbCRqePpUDLZr8ktJ4v9tg80=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		bMGAlJqzrltTHFXFiOw98wwSJuA=
+		FE0+WFhn7LcOM9p8w2W+V+dzG1I=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		R0kIodK1J7HvhiRj9wTlfTu2YEw=
+		aFNQeiToc+3HE+smyzUf1TyoyDQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		/JynWXHKY4WAie42Vxih39IBPZE=
+		cPLN6jmjQoI8fhqHzMr5ReGqXwg=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
 		GwQtceJ76VlFUI9rsx1jqCO4ZF8=
+		</data>
+		<key>RedHatDisplay-Bold.otf</key>
+		<data>
+		eSbQzRXmTBRyYxCs1DS5yvZMY/c=
+		</data>
+		<key>RedHatDisplay-Medium.otf</key>
+		<data>
+		fgw6LzI2q0LWexUPolwWTD8FgV4=
 		</data>
 		<key>animate_scan_iOS.json</key>
 		<data>
@@ -389,14 +397,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qfOm68MPVXFi/n1kzxv0lWphI9VDKqho7MMlwNnt520=
+			aK7NfCwFFRdK0hDSw7V/jNsfAeBbQmj7JBmDoPhCkzk=
 			</data>
 		</dict>
 		<key>Headers/idnow_eid-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l0teHXrdQwSqxaAyj9QSgJSO0dO+kwQCuuMdHff+s6E=
+			L+kT9MUqKpk/CpXIULLkfuamPQbu6LcRpL7ENPHs1oA=
 			</data>
 		</dict>
 		<key>Headers/idnow_eid.h</key>
@@ -410,7 +418,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zB3nE/KXYIB5b/Kd8rdhxNdQxYHo0QehwB/6OvvjoV8=
+			lqhXZvPLZuNJB1pGEmu1+RPRxhQJZR6yvdk2KkGtRoQ=
 			</data>
 		</dict>
 		<key>IDNowCountries.json</key>
@@ -424,21 +432,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			degwYfLepkJv9iGtjlngKAOMxnJfQkJ24mSaAel/Yzs=
+			dLPss1NUgsvElQJZuZImdlc2N92QvJOxb9KEw99rvOU=
 			</data>
 		</dict>
 		<key>Main.storyboardc/4T0-9q-ulx-view-aEG-AN-Z5X.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mh3DtkAyhGy/rsSjYDPpzn452QTxjfYxsipQ75HDg2w=
+			6aLAeYAUUb1mIlNAH3BLyt+MgAkrlRhMbwRhYnh66Vg=
 			</data>
 		</dict>
 		<key>Main.storyboardc/DSD-yn-LvZ-view-ZIi-nX-EFq.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9Bv5+5V65cw42M+jzQeHTyyccKb62beQ0LGhrVHgCk4=
+			oB3DGNDw3CCzlW+HRuw8orBTzMeocB2oAiGgwDoOxFs=
 			</data>
 		</dict>
 		<key>Main.storyboardc/IDN_eIDCardCommunicationViewController.nib</key>
@@ -522,98 +530,98 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WojaWOiHfbz5ftXqkesSH5RySNuQxmMMtZF48IKeqwI=
+			hSNdoAhwWZMFITzFSnbzdLs2YU6iYhd0JZ0uwhZxy80=
 			</data>
 		</dict>
 		<key>Main.storyboardc/USB-HO-aHV-view-eqG-i7-24r.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5KBPMDkfHK/eOOFZoZOR2S+QoLbIsmJPpn4NOOKR6Fo=
+			9nSLH5JkhryuS0cv+kzEws80Z91OPmVspglXZuRwook=
 			</data>
 		</dict>
 		<key>Main.storyboardc/Xec-zN-vDX-view-ArN-Yg-uDW.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6+dDSrXKL7d0oQK78DqMH2ZzNwdYQVZburjCGzbg8SA=
+			bcoQO+yUt+92MFUzHxNZ3Sr4k7nMOX5824HWGXIeX5Q=
 			</data>
 		</dict>
 		<key>Main.storyboardc/YqU-pO-g8U-view-bAV-iu-57O.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			s0ZNRMRsvgd+nzHKMj7AtkvgqkMjwfEfeJ6t8lJ7MXs=
+			HWeMK5EIAUWdJFcJUqS3b9td0iEJ49KwWf7GILGvsVs=
 			</data>
 		</dict>
 		<key>Main.storyboardc/Yr8-uD-Yb2-view-bIo-uh-sFa.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			b8JFiJbPf4j6Bk8h1/2aGmyzhSC+iP2bqtOlxqJ+CIo=
+			qKxQ177xjJRGtE1qADyZaZ4B42hpUQqCdL61tMzaol0=
 			</data>
 		</dict>
 		<key>Main.storyboardc/kGX-zu-Wm7-view-MAL-0D-p39.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YbOZq5pKBsRj/NpczGSCZIxL7E3amqlVYypWF+xlegQ=
+			E3kXIpIQJic8yYNBd63U7DySvYtW4Dhvvg2RHV2RPYM=
 			</data>
 		</dict>
 		<key>Main.storyboardc/lcy-Cu-uBz-view-oFb-Ub-X53.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RuUtoN2RcmXVuucFq9LFrJHGuvhLOac/+Fd1waSvbCA=
+			tPIBN07SxXzmbP0Eofk2Tf5MVOt9+VUrFQCtFqcRlww=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PuUpai9GKX8EQUY3EdihCUgz91FY3zrOwomNBVqGG3Q=
+			CogmKg3it4LFRSMdnaSQtLd6HR1sOO8Ab+IEwrHIhRg=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EOgIHPS1yJcO9THOCYO5NymbHpkw9s4A/iji2LNp5Q8=
+			6D/UwYv5ZmTRHZGJTlF3enY1GLpJOJV/KzzCwApWUJ8=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vXZ8f/aeC0DUHN9np81w5CewIsCyCD1JlEdmN+CidWU=
+			Dmq9ssLerOzdlOas8hlf21MIury7p8YyIqmc70lsbzg=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H30D2qPYOrz4bkph5qJ8NAnMZ/L1XilOGBhyiH7n5mY=
+			G/TP2N7a7fJ6pZpyPqJHpLafgffshVAE5+XjwwQOoSY=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vXZ8f/aeC0DUHN9np81w5CewIsCyCD1JlEdmN+CidWU=
+			Dmq9ssLerOzdlOas8hlf21MIury7p8YyIqmc70lsbzg=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wFzuIqUDI9VLxV/6bWiMHqUw/9z+DewNtxuKbYIu1fA=
+			ZiiXrdLytoI5Wj+IbCjbC9zNF+3od4x4nUZ7taqTsQs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R8g1nhSoVrQ4UN9iF5ZwnU+JOWGwX9Os5licEm/aW4I=
+			yRkeM935rAk6F4+jHLjwzeJwhPrmkvtBOD3Fs8IWeyo=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
@@ -621,6 +629,20 @@
 			<key>hash2</key>
 			<data>
 			ZlLDvW2u/nCfMZvbfn7qrIFWbgMcJ3opSh8Nlce3hvU=
+			</data>
+		</dict>
+		<key>RedHatDisplay-Bold.otf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n2ngnAxRsiQynpO/E+/AuGkugAfN6HDacFTczTsQv+I=
+			</data>
+		</dict>
+		<key>RedHatDisplay-Medium.otf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Cxwb/kc6hXDzsa9SYIWY50OUBF8LW5tKwY2sWpX0w8A=
 			</data>
 		</dict>
 		<key>animate_scan_iOS.json</key>

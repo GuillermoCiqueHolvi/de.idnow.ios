@@ -212,10 +212,10 @@
 "IDNOW_ERROR_DESCRIPTION_1009_404" = "您的认证码错误。请再试一次。";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_410" = "您的身份证不再有效。 请联系我们的支持support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_410" = "您的身份证不再有效。 请联系我们的支持support@idnow.io";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_412" = "您的身份证不再有效。 请联系我们的支持support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_412" = "您的身份证不再有效。 请联系我们的支持support@idnow.io";
 
 /* No comment provided by engineer. */
 "IDNOW_ERROR_DESCRIPTION_1009_500" = "很抱歉，出错了！请您跟我们的客服支持联系%@ 并且告知他错误代码：%@";
@@ -393,12 +393,6 @@
 
 /* No comment provided by engineer. */
 "INFO_LICENSE_WIGGLE_DESCRIPTION" = "请将您的护照从上到下来回倾斜，以便于护照上的防伪标识可以清晰被认出。";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_MESSAGE" = "身份认证无法在越狱的手机上进行。";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_TITLE" = "已越狱的手机";
 
 /* No comment provided by engineer. */
 "NAVIGATION_ITEM_BACK_BUTTON_TITLE_DEFAULT" = "返回";

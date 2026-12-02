@@ -212,10 +212,10 @@
 "IDNOW_ERROR_DESCRIPTION_1009_404" = "Votre numéro d'identification est incorrect. Veuillez le vérifier puis réessayez.";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_410" = "Votre identifiant Ident n'est plus valide. Veuillez contacter notre support support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_410" = "Votre identifiant Ident n'est plus valide. Veuillez contacter notre support support@idnow.io";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_412" = "Votre identifiant Ident n'est plus valide. Veuillez contacter notre support support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_412" = "Votre identifiant Ident n'est plus valide. Veuillez contacter notre support support@idnow.io";
 
 /* No comment provided by engineer. */
 "IDNOW_ERROR_DESCRIPTION_1009_500" = "Une erreur inattendue s'est produite. Veuillez vous adresser à notre support %@ et indiquer le numéro d'erreur suivant : %@";
@@ -393,12 +393,6 @@
 
 /* No comment provided by engineer. */
 "INFO_LICENSE_WIGGLE_DESCRIPTION" = "Veuillez maintenant tourner votre carte vers le bas afin que nous puissions lire les caractéristiques de sécurité.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_MESSAGE" = "Impossible d'effectuer une identification sur un appareil jailbreaké.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_TITLE" = "Appareil jailbreaké";
 
 /* No comment provided by engineer. */
 "NAVIGATION_ITEM_BACK_BUTTON_TITLE_DEFAULT" = "Retour";

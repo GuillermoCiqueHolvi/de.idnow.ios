@@ -212,10 +212,10 @@
 "IDNOW_ERROR_DESCRIPTION_1009_404" = "Ваш ID-идентификатор неверен. Пожалуйста, проверьте и повторите попытку.";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_410" = "Ваш идентификационный номер больше не действителен. Пожалуйста, свяжитесь с нашей службой поддержки support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_410" = "Ваш идентификационный номер больше не действителен. Пожалуйста, свяжитесь с нашей службой поддержки support@idnow.io";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_412" = "Ваш идентификационный номер больше не действителен. Пожалуйста, свяжитесь с нашей службой поддержки support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_412" = "Ваш идентификационный номер больше не действителен. Пожалуйста, свяжитесь с нашей службой поддержки support@idnow.io";
 
 /* No comment provided by engineer. */
 "IDNOW_ERROR_DESCRIPTION_1009_500" = "К сожалению, произошла внутренняя ошибка. Пожалуйста, свяжитесь с поддержкой %@ и сообщите следующий номер ошибки: %@";
@@ -393,12 +393,6 @@
 
 /* No comment provided by engineer. */
 "INFO_LICENSE_WIGGLE_DESCRIPTION" = "Пожалуйста, наклоните ваш документ вверх и вниз, чтобы мы могли увидеть его защитные элементы.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_MESSAGE" = "Невозможно провести идентификацию на взломанном устройстве.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_TITLE" = "Взломанное устройство";
 
 /* No comment provided by engineer. */
 "NAVIGATION_ITEM_BACK_BUTTON_TITLE_DEFAULT" = "Назад";

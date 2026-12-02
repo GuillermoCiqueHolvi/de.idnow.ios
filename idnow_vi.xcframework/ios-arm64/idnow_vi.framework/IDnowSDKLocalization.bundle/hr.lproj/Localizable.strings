@@ -212,10 +212,10 @@
 "IDNOW_ERROR_DESCRIPTION_1009_404" = "Vaš Ident ID nije ispravan. Provjerite i pokušajte ponovno.";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_410" = "Vaš Ident ID više nije važeći. Kontaktirajte našu podršku na support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_410" = "Vaš Ident ID više nije važeći. Kontaktirajte našu podršku na support@idnow.io";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_412" = "Vaš Ident ID više nije važeći. Kontaktirajte našu podršku na support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_412" = "Vaš Ident ID više nije važeći. Kontaktirajte našu podršku na support@idnow.io";
 
 /* No comment provided by engineer. */
 "IDNOW_ERROR_DESCRIPTION_1009_500" = "Nažalost, došl je do interne greške. Kontaktirajte našu podršku %@ i navedite sljedeći broj pogreške: %@";
@@ -393,12 +393,6 @@
 
 /* No comment provided by engineer. */
 "INFO_LICENSE_WIGGLE_DESCRIPTION" = "Nakosite dokument gore/dolje kako bi se mogle vidjeti sigurnosne značajke na njemu.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_MESSAGE" = "Nije moguće obaviti identifikaciju na provaljenom uređaju.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_TITLE" = "Provaljeni uređaj";
 
 /* No comment provided by engineer. */
 "NAVIGATION_ITEM_BACK_BUTTON_TITLE_DEFAULT" = "Natrag";

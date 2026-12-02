@@ -212,10 +212,10 @@
 "IDNOW_ERROR_DESCRIPTION_1009_404" = "Jouw Ident-ID is niet correct. Controleer en probeer het opnieuw.";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_410" = "Je Ident ID is niet langer geldig. Neem contact op met onze assistentie support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_410" = "Je Ident ID is niet langer geldig. Neem contact op met onze assistentie support@idnow.io";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_412" = "Je Ident ID is niet langer geldig. Neem contact op met onze assistentie support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_412" = "Je Ident ID is niet langer geldig. Neem contact op met onze assistentie support@idnow.io";
 
 /* No comment provided by engineer. */
 "IDNOW_ERROR_DESCRIPTION_1009_500" = "Helaas is er een interne fout opgetreden. Neem contact op met onze hulpdienst %@] en vermeld het volgende foutnummer: %@";
@@ -393,12 +393,6 @@
 
 /* No comment provided by engineer. */
 "INFO_LICENSE_WIGGLE_DESCRIPTION" = "Kantel je document alstublieft omhoog en omlaag, zodat we de beveiligingsdelen zien.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_MESSAGE" = "Niet in staat om een identificatie uit te voeren op een apparaat dat een jailbreak heeft.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_TITLE" = "Apparaat met jailbreak";
 
 /* No comment provided by engineer. */
 "NAVIGATION_ITEM_BACK_BUTTON_TITLE_DEFAULT" = "Terug";

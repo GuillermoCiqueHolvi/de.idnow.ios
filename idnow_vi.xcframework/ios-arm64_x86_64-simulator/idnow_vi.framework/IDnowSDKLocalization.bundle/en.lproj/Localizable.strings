@@ -215,10 +215,10 @@
 "IDNOW_ERROR_DESCRIPTION_1009_404" = "Your Ident-ID is not correct. Please check and try again.";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_410" = "Your Ident ID is no longer valid. Please contact our support support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_410" = "Your Ident ID is no longer valid. Please contact our support support@idnow.io";
 
 /* No comment provided by engineer. */
-"IDNOW_ERROR_DESCRIPTION_1009_412" = "Your Ident ID is no longer valid. Please contact our support support@mail.idnow.de";
+"IDNOW_ERROR_DESCRIPTION_1009_412" = "Your Ident ID is no longer valid. Please contact our support support@idnow.io";
 
 /* No comment provided by engineer. */
 "IDNOW_ERROR_DESCRIPTION_1009_500" = "Unfortunately an internal error has occurred. Please contact our support %@ and state the following error number: %@";
@@ -398,12 +398,6 @@
 
 /* No comment provided by engineer. */
 "INFO_LICENSE_WIGGLE_DESCRIPTION" = "Please tilt your document up and down, so we can see it's security features.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_MESSAGE" = "Unable to perform an identification on a jailbroken device.";
-
-/* No comment provided by engineer. */
-"JAILBREAK_ERROR_ALERT_TITLE" = "Jailbroken Device";
 
 /* No comment provided by engineer. */
 "NAVIGATION_ITEM_BACK_BUTTON_TITLE_DEFAULT" = "Back";

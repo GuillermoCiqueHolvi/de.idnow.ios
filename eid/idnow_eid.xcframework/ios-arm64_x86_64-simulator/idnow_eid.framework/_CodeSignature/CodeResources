@@ -6,11 +6,11 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		+MgSpiOJUsk5b+ZpjvbLyVQED+8=
+		28hKYEdNL7w7CHVUCdfiTNHdFDs=
 		</data>
 		<key>Headers/idnow_eid-Swift.h</key>
 		<data>
-		QwfUC9DPRbX/Dmzg/Ueu1apke24=
+		WIMPVhX2exUTnRXCIiNYt5D4Hc0=
 		</data>
 		<key>Headers/idnow_eid.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>IDN_eIDTutorialCell.nib</key>
 		<data>
-		+eXcxpqF+Di4te2WeLCqD5fWJC8=
+		cMpF09deAiYis+agbA3I93qb4gk=
 		</data>
 		<key>IDNowCountries.json</key>
 		<data>
@@ -26,19 +26,19 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		iC3tNAIBR7FFHwxDGLsn1Sfeop0=
+		l4n5kHK5YZNzZjzBKuNmH64PIAQ=
 		</data>
 		<key>Main.storyboardc/4A7-6o-ySM-view-S9Q-Fw-hIu.nib</key>
 		<data>
-		2tnK9SWCK/2EwXhpYftNZ8sgI4o=
+		c4LbWT5ucj4oVRZY3BiOxyUXfNU=
 		</data>
 		<key>Main.storyboardc/4T0-9q-ulx-view-aEG-AN-Z5X.nib</key>
 		<data>
-		43oZrUGVvgU5fYJfnu5c/2su/6g=
+		QD+jsR9oPIgba6/GL6rfmNfoh88=
 		</data>
 		<key>Main.storyboardc/DSD-yn-LvZ-view-ZIi-nX-EFq.nib</key>
 		<data>
-		v/K7qasEMpszWr+GWwJLcG3cEdI=
+		AS28tIHbDz+DR1bbYWhwfGJskXI=
 		</data>
 		<key>Main.storyboardc/IDN_eIDCardCommunicationViewController.nib</key>
 		<data>
@@ -86,87 +86,95 @@
 		</data>
 		<key>Main.storyboardc/Q0r-e8-XU3-view-3a2-mP-f9M.nib</key>
 		<data>
-		9FqC8cnblGYjuSwd8LwH3R/6f6M=
+		YlNPAlOhQTWMZNw1kUokvFQFIBg=
 		</data>
 		<key>Main.storyboardc/USB-HO-aHV-view-eqG-i7-24r.nib</key>
 		<data>
-		/GqQze4W3SNqUfFfNBmtsheroz4=
+		WRxLH0iINtCBEx1zdBbeHHOXeGA=
 		</data>
 		<key>Main.storyboardc/Xec-zN-vDX-view-ArN-Yg-uDW.nib</key>
 		<data>
-		IgAolHx82M9uPTWT2W1vKbShcUI=
+		PdMsx0ONxtUn1VtOJ0NbB6+fnSk=
 		</data>
 		<key>Main.storyboardc/YqU-pO-g8U-view-bAV-iu-57O.nib</key>
 		<data>
-		jqSgToKOHEsc1wG1pPowQRGcoB8=
+		jZnfIkGchMHCLOf7L4kXW2cwmbI=
 		</data>
 		<key>Main.storyboardc/Yr8-uD-Yb2-view-bIo-uh-sFa.nib</key>
 		<data>
-		76Ab+FrIB8KEWFbJnVHbhPM72PU=
+		XB8oPNxhaAjym+Ylgn4V1ZBihH4=
 		</data>
 		<key>Main.storyboardc/kGX-zu-Wm7-view-MAL-0D-p39.nib</key>
 		<data>
-		XG/voMn6h5R8J41Os1L/nVKpQ3o=
+		7KSLnGLt1yOMOICsDuVgA0EZkJg=
 		</data>
 		<key>Main.storyboardc/lcy-Cu-uBz-view-oFb-Ub-X53.nib</key>
 		<data>
-		SFufhQvQqHjyzbN0hGD3kfx4dhI=
+		0rqDPGJqtR06wATd5KqCvki0wJs=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		KphSr3ymBbPEpCTQ1XsSvWI5xgg=
+		dE2Fh4elOHCBv6SGMKzbgm5VGiI=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		ZvD5a23e4N5iUvnGI9f3x1RBEbU=
+		Ex/K3R6567KHzo9RKHfliTMU03g=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		32pupqqWTp6PHx+aXoGddAWycDE=
+		7fAcfB11kKwFA6qul0A4jgtL2t4=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		TqMEoEDu5gfVr92dgozD6EFucvc=
+		H0AxBM0KgEUmIjS3VL0upinrgog=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		aBa3dvWmIa26UwerW149wo8usro=
+		Ox6ou8EnOLerQlugYibOUPQg9HI=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		TqMEoEDu5gfVr92dgozD6EFucvc=
+		H0AxBM0KgEUmIjS3VL0upinrgog=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		XJGUni1q/FFj2I8o9DAtbRvX39w=
+		StDXsx70dRpwYxaKs6z/C2hK9FE=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		32pupqqWTp6PHx+aXoGddAWycDE=
+		7fAcfB11kKwFA6qul0A4jgtL2t4=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		aB8Xwb5611/uLoMb1d8kI/XrrAI=
+		PGWmZSQZC52IQoW96VWgbmNH3+0=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		n3ROchqCtNdW3JOIbKwm4blcws8=
+		JoQvSeoP2QGcDjtDSFGa+p8IDYM=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		aB8Xwb5611/uLoMb1d8kI/XrrAI=
+		PGWmZSQZC52IQoW96VWgbmNH3+0=
 		</data>
 		<key>Modules/idnow_eid.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		EHzfjIZd/r1r895K+Bj8Mg5QstY=
+		JDTGJz7FN/N3GmQXUcPpkyUNnUc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		/JynWXHKY4WAie42Vxih39IBPZE=
+		cPLN6jmjQoI8fhqHzMr5ReGqXwg=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
 		GwQtceJ76VlFUI9rsx1jqCO4ZF8=
+		</data>
+		<key>RedHatDisplay-Bold.otf</key>
+		<data>
+		eSbQzRXmTBRyYxCs1DS5yvZMY/c=
+		</data>
+		<key>RedHatDisplay-Medium.otf</key>
+		<data>
+		fgw6LzI2q0LWexUPolwWTD8FgV4=
 		</data>
 		<key>animate_scan_iOS.json</key>
 		<data>
@@ -413,14 +421,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			t0BnChktqWUYFzpQ/ced008J+40gc//m9O6q2PcPHOI=
+			aK7NfCwFFRdK0hDSw7V/jNsfAeBbQmj7JBmDoPhCkzk=
 			</data>
 		</dict>
 		<key>Headers/idnow_eid-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IP56UzN8ixuz2aEM1/eZdXm9Iqpo8xWPw7aE2HesT7A=
+			Ipz2Loecz7OPICo7Sh52zOFbFFGlKmfRM6P6n+2DhI4=
 			</data>
 		</dict>
 		<key>Headers/idnow_eid.h</key>
@@ -434,7 +442,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zB3nE/KXYIB5b/Kd8rdhxNdQxYHo0QehwB/6OvvjoV8=
+			lqhXZvPLZuNJB1pGEmu1+RPRxhQJZR6yvdk2KkGtRoQ=
 			</data>
 		</dict>
 		<key>IDNowCountries.json</key>
@@ -448,21 +456,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			degwYfLepkJv9iGtjlngKAOMxnJfQkJ24mSaAel/Yzs=
+			dLPss1NUgsvElQJZuZImdlc2N92QvJOxb9KEw99rvOU=
 			</data>
 		</dict>
 		<key>Main.storyboardc/4T0-9q-ulx-view-aEG-AN-Z5X.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mh3DtkAyhGy/rsSjYDPpzn452QTxjfYxsipQ75HDg2w=
+			6aLAeYAUUb1mIlNAH3BLyt+MgAkrlRhMbwRhYnh66Vg=
 			</data>
 		</dict>
 		<key>Main.storyboardc/DSD-yn-LvZ-view-ZIi-nX-EFq.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9Bv5+5V65cw42M+jzQeHTyyccKb62beQ0LGhrVHgCk4=
+			oB3DGNDw3CCzlW+HRuw8orBTzMeocB2oAiGgwDoOxFs=
 			</data>
 		</dict>
 		<key>Main.storyboardc/IDN_eIDCardCommunicationViewController.nib</key>
@@ -546,140 +554,140 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WojaWOiHfbz5ftXqkesSH5RySNuQxmMMtZF48IKeqwI=
+			hSNdoAhwWZMFITzFSnbzdLs2YU6iYhd0JZ0uwhZxy80=
 			</data>
 		</dict>
 		<key>Main.storyboardc/USB-HO-aHV-view-eqG-i7-24r.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5KBPMDkfHK/eOOFZoZOR2S+QoLbIsmJPpn4NOOKR6Fo=
+			9nSLH5JkhryuS0cv+kzEws80Z91OPmVspglXZuRwook=
 			</data>
 		</dict>
 		<key>Main.storyboardc/Xec-zN-vDX-view-ArN-Yg-uDW.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6+dDSrXKL7d0oQK78DqMH2ZzNwdYQVZburjCGzbg8SA=
+			bcoQO+yUt+92MFUzHxNZ3Sr4k7nMOX5824HWGXIeX5Q=
 			</data>
 		</dict>
 		<key>Main.storyboardc/YqU-pO-g8U-view-bAV-iu-57O.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			s0ZNRMRsvgd+nzHKMj7AtkvgqkMjwfEfeJ6t8lJ7MXs=
+			HWeMK5EIAUWdJFcJUqS3b9td0iEJ49KwWf7GILGvsVs=
 			</data>
 		</dict>
 		<key>Main.storyboardc/Yr8-uD-Yb2-view-bIo-uh-sFa.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			b8JFiJbPf4j6Bk8h1/2aGmyzhSC+iP2bqtOlxqJ+CIo=
+			qKxQ177xjJRGtE1qADyZaZ4B42hpUQqCdL61tMzaol0=
 			</data>
 		</dict>
 		<key>Main.storyboardc/kGX-zu-Wm7-view-MAL-0D-p39.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YbOZq5pKBsRj/NpczGSCZIxL7E3amqlVYypWF+xlegQ=
+			E3kXIpIQJic8yYNBd63U7DySvYtW4Dhvvg2RHV2RPYM=
 			</data>
 		</dict>
 		<key>Main.storyboardc/lcy-Cu-uBz-view-oFb-Ub-X53.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RuUtoN2RcmXVuucFq9LFrJHGuvhLOac/+Fd1waSvbCA=
+			tPIBN07SxXzmbP0Eofk2Tf5MVOt9+VUrFQCtFqcRlww=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sx9dyj0RZzaTHntc7o23Ga7aFrFG89hBte7MhrsRo2g=
+			v5be3nMBSq3BARp6L0EvKYM40c/mt/k+VMgpssZM/eg=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NkI7zxhWg18RSwfq+Vhul6+eC3smKcMl4BGP4TyMFLE=
+			nZ5pRFVis8yuuXNxk3eVZyRBr1a4JPHTtREp96xK8xs=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9OTVLNP4FG3R78z8eUMWftMJ90CGVBNPC6u8s2ZRrDI=
+			Ja7i9DrVaacNBF6eirZt7KpgMJ+gY8i8rDQFZbszzf8=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DCIlGu4aUUMlQv1uh1LT/mVUbM37j4KslMKRLj4FYbY=
+			Fdu2JfzuhhQJe98b5YSjs5B8kpi7YG8bZE91mEvdfp0=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			98xdkkD7hZOiZKldq1Eb0wvupeXmiApKE5p6lveComw=
+			2GLS4/jZEz0EDvN9ud2m/d5DTXNF3ioO7dUEPuJQmAM=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DCIlGu4aUUMlQv1uh1LT/mVUbM37j4KslMKRLj4FYbY=
+			Fdu2JfzuhhQJe98b5YSjs5B8kpi7YG8bZE91mEvdfp0=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q4tu4EHhEkUjGPxKPXb9PviEnuuiyWmbG1RkFSIKglI=
+			ssxaOkg6geBcdxBiPLi6q8EHag3Q15FAzIyBCLswyTE=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9OTVLNP4FG3R78z8eUMWftMJ90CGVBNPC6u8s2ZRrDI=
+			Ja7i9DrVaacNBF6eirZt7KpgMJ+gY8i8rDQFZbszzf8=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3gSbFY1V+cw9JRmsRjTMoVaUFZv+ZIN04KrBeH/+Cxk=
+			F7XwVukRr/YeXSCYQKoa4AUKtzPJvhdiCc6Wd3+N9GQ=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OHfeyCXDanj+6NHlRjHKj35dTFq6rMOuHjxuD1X8vaM=
+			seFYe0+4U6M11ATDMI0rivLLiS17WgH6T5F4ZhoVseM=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3gSbFY1V+cw9JRmsRjTMoVaUFZv+ZIN04KrBeH/+Cxk=
+			F7XwVukRr/YeXSCYQKoa4AUKtzPJvhdiCc6Wd3+N9GQ=
 			</data>
 		</dict>
 		<key>Modules/idnow_eid.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ykIaMrApHuMzbow95vRYhIEpgTajgnY50D5X0v2AmtU=
+			mx3okcy/DFJFHItIePZfRrmOxMvSeTO6uPdvIKsg42Q=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R8g1nhSoVrQ4UN9iF5ZwnU+JOWGwX9Os5licEm/aW4I=
+			yRkeM935rAk6F4+jHLjwzeJwhPrmkvtBOD3Fs8IWeyo=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
@@ -687,6 +695,20 @@
 			<key>hash2</key>
 			<data>
 			ZlLDvW2u/nCfMZvbfn7qrIFWbgMcJ3opSh8Nlce3hvU=
+			</data>
+		</dict>
+		<key>RedHatDisplay-Bold.otf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			n2ngnAxRsiQynpO/E+/AuGkugAfN6HDacFTczTsQv+I=
+			</data>
+		</dict>
+		<key>RedHatDisplay-Medium.otf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Cxwb/kc6hXDzsa9SYIWY50OUBF8LW5tKwY2sWpX0w8A=
 			</data>
 		</dict>
 		<key>animate_scan_iOS.json</key>
